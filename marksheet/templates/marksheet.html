@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <fieldset>
+      <legend>student marksheet</legend>
+      <form method="POST">
+        {% csrf_token %}
+        ID:
+        <input type="text" placeholder="enter your ID" name="ID"/><br><br>
+        Name:
+        <input type="text" placeholder="enter your name" name="Name" /><br><br>
+        Class:
+        <input type="text" placeholder="enter your class" name="Class" /><br><br>
+        <h3>enter your marks:-</h3>
+        Python:
+        <input type="number" placeholder="enter your Python marks" name="Python" /><br><br>
+        Java:
+        <input type="number" placeholder="enter your Java marks" name="Java"/><br><br>
+        OPPs:
+        <input type="number" placeholder="enter your Django marks" name="OPPs" /><br><br>
+        Data_Sci:
+        <input type="number" placeholder="enter your Data Science marks" name="Data_Sci" /><br><br>
+        Data_Analytics:
+        <input type="number" placeholder="enter your Data Analytics marks" name="Data_Analytics"/><br><br>
+        <center><button>Submit</button></center>
+        
+
+
+
+
+        
+      </form>
+    </fieldset>
+
+      <script src="script.js"></script>
+  </body>
+</html>
